@@ -105,7 +105,7 @@ npm run dev
 > Add your deployed Netlify/Vercel URL here.
 
 ```
-https://your-live-demo-url.netlify.app
+https://anurag-gupta-todo.netlify.app/
 ```
 
 ---
